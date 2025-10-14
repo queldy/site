@@ -1,0 +1,49 @@
+/ (root)
+│  index.html
+│  projects.html
+│  about.html
+│  contact.html
+│
+├─ assets/
+│   ├─ css/
+│   │    styles.css
+│   └─ js/
+│        main.js
+│
+└─ assets/
+     ├─ icons/
+     │    logo.svg
+     │    logo.png
+     │    favicon.ico
+     │    favicon-16x16.png
+     │    favicon-32x32.png
+     │    favicon-48x48.png
+     │    favicon-64x64.png
+     └─ img/
+          hero1.jpg
+          hero2.jpg
+          hero3.jpg
+          hero4.jpg
+          hero5.jpg
+          project1.jpg
+          project2.jpg
+          project3.jpg
+
+          /* Custom minimal styling */
+
+body {
+  font-family: system-ui, sans-serif;
+}
+
+/* Ensure images in cards don’t overflow */
+.card-img-top {
+  object-fit: cover;
+  height: 200px;
+}
+
+/* Small spacing tweaks */
+footer a {
+  text-decoration: none;
+}
+
+/* You may add more custom CSS as needed */
