@@ -28,22 +28,9 @@
           project1.jpg
           project2.jpg
           project3.jpg
+          project4.jpg
+          project5.jpg
+          project6.jpg
 
           /* Custom minimal styling */
 
-body {
-  font-family: system-ui, sans-serif;
-}
-
-/* Ensure images in cards don’t overflow */
-.card-img-top {
-  object-fit: cover;
-  height: 200px;
-}
-
-/* Small spacing tweaks */
-footer a {
-  text-decoration: none;
-}
-
-/* You may add more custom CSS as needed */
